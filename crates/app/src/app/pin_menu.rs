@@ -131,7 +131,9 @@ impl App {
                 if let Outcome::Chosen(id) = outcome {
                     let owner = self.popup.as_ref().map(|p| p.owner).unwrap_or(0);
                     self.close_popup();
-                    self.pin_action(el, owner, id);
+                    if !self.ocr_action(owner, id) {
+                        self.pin_action(el, owner, id);
+                    }
                 }
             }
             _ => {}

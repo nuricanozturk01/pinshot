@@ -60,6 +60,7 @@ pub fn tr(s: &'static str) -> &'static str {
 
 pub static EN: &[(&str, &str)] = &[
     ("Sürüm", "Version"),
+    ("Tümünü seç", "Select all"),
     ("Yakala, işaretle, sabitle, metni tanı ve ekranı kaydet.", "Capture, annotate, pin, recognise text and record your screen."),
     ("Proje sayfası", "Project page"),
     ("Log klasörü", "Log folder"),

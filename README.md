@@ -84,6 +84,9 @@ On macOS, `Ctrl` here means `⌘ Command`.
 **Pinned images:** drag to move, scroll to resize, `Alt`+scroll for transparency, double-click or `Esc` to close,
 right-click for more.
 
+**Text window (OCR):** select with the mouse (double-click for a word, triple-click for a line) or with
+`Shift`+arrows / `Ctrl+A`, then copy with `Ctrl+C` or right-click. With nothing selected, copy takes all the text.
+
 **Recording:** press the recording shortcut (or the red button in the toolbar), pick MP4 or GIF, drag an area, and stop
 with the same shortcut. The file is saved to your capture folder and copied to the clipboard. MP4 uses full colour
 detail by default; turn that off in the panel if a player cannot play it.
